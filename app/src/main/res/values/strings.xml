@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">CalculadoraIMC</string>
+    <string name="altura">altura</string>
+    <string name="peso">peso</string>
+    <string name="resultado_do_imc">Resultado do IMC: %s</string>
+</resources>
